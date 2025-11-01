@@ -1,0 +1,106 @@
+body {
+  background-color: #f5f7fa;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 50px;
+}
+
+.App {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: #e3f2fd;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.todo:hover {
+  background: #bbdefb;
+  transform: scale(1.02);
+}
+
+.task.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.input-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #90caf9;
+  outline: none;
+}
+
+input:focus {
+  border-color: #1976d2;
+}
+
+.add-btn {
+  margin-left: 8px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #0d47a1;
+  transform: scale(1.05);
+}
+
+.delete-btn {
+  margin-left: 10px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  border: none;
+  background: #ff4d4f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+  transform: scale(1.1);
+}
